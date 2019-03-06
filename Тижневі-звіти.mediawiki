@@ -17,6 +17,6 @@
 # Опрацювала розділ 1 книги "Alan Dennis Systems Analysis and Design"
 === Тижневий звіт №2 ===
 # Відвідала лекцію "Hacking Glucometer із Іваном Юрочком"
-# Опрацювала таблицю хлібних одиниць(http://www.diabetes-ru.org/files/prodavcu-proizvoditelyu/TableXE_230114.pdf)
+# Опрацювала таблицю хлібних одиниць (http://www.diabetes-ru.org/files/prodavcu-proizvoditelyu/TableXE_230114.pdf)
 # Почала працювати над другим етапом курсової роботи
 # Опрацювала розділ 3 книги "Alan Dennis Systems Analysis and Design"
